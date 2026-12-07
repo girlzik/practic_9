@@ -32,6 +32,7 @@ namespace Практика_7
                 MessageBox.Show("Неверный ввод!");
                 return;
             }
+            //другое какое-то изменение
             if (number < -999 || number > 999)
             {
                 MessageBox.Show("Введите трехзначное число!");
