@@ -6,13 +6,16 @@ using System.Threading.Tasks;
 
 namespace Практика_7
 {
+    /// <summary>
+    /// Класс спортсмена
+    /// </summary>
     class Sportman
     {
-        public string Name;
-        public string Sport;
-        int win = 0;
-        double state = 80;
-        double energy = 100;
+        public string Name; //имя
+        public string Sport; //вид спорта
+        int win = 0; //кол-во побед
+        double state = 80; //физическое состояние
+        double energy = 100; //энергия
         //автоматически устанавливает 0 при отрицательном значении
         public int Win
         {
