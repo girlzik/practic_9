@@ -29,7 +29,7 @@ namespace Практика_7
             Lb.Content = null;
             if (!int.TryParse(Number_tb.Text, out int number))
             {
-                MessageBox.Show("Вы ввели не число");
+                MessageBox.Show("Вы ввели не число или число не целое!/nПовторите ввод");
                 return;
             }
             if (number < -999 || number > 999)
