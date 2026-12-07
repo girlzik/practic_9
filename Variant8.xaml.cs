@@ -29,10 +29,9 @@ namespace Практика_7
             Lb.Content = null;
             if (!int.TryParse(Number_tb.Text, out int number))
             {
-                MessageBox.Show("Неверный ввод!");
+                MessageBox.Show("Вы ввели не число или число не целое!/nПовторите ввод");
                 return;
             }
-            //другое какое-то изменение
             if (number < -999 || number > 999)
             {
                 MessageBox.Show("Введите трехзначное число!");
